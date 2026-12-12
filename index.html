@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eggless cakes, cookies and brownies from Kesar Bakes, a fictional home bakery in Indore.">
+  <title>Kesar Bakes | Eggless bakes from our Indore kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kesar Bakes home">
+      <img src="images/raw/kesar-bakes-mark.svg" alt="" width="42" height="42">
+      <span>Kesar <em>Bakes</em></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#menu">Our menu</a><a href="#about">Why us</a><a href="#reviews">Reviews</a><a class="nav-cta" href="#enquiry">Order enquiry</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HOME-BAKED · EGGLESS · INDORE</p>
+        <h1>Eggless bakes from our <span>Indore kitchen.</span></h1>
+        <p class="hero-text">Fresh every day, Tuesday to Sunday. Order on WhatsApp or send an enquiry.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">See the menu</a>
+          <a class="button button-outline" href="#enquiry">Send an enquiry</a>
+        </div>
+        <p class="hero-note">Made with care, shared with love.</p>
+      </div>
+      <div class="hero-art">
+        <img
+          src="images/hero-1600.webp"
+          srcset="images/hero-800.webp 800w, images/hero-1600.webp 1600w"
+          sizes="100vw"
+          width="1600"
+          height="900"
+          alt="Kesar pista cake, cookies, brownies and a cupcake on a wooden table" 
+          fetchpriority="high">
+
+        <div class="round-stamp">BAKED<br>FRESH<br>WITH LOVE</div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p>
+        <h2>Fresh from our kitchen</h2>
+        <p>Find your new favourite among our cakes, cookies and more.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Cakes">Cakes</button>
+        <button class="filter" data-filter="Cookies">Cookies</button>
+        <button class="filter" data-filter="Brownies and cupcakes">Brownies & cupcakes</button>
+        <button class="filter" data-filter="Healthy bakes">Healthy bakes</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="menu-footnote">All prices are in INR. Custom birthday cakes start from ₹1,200 per kg and need 24 hours' notice.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-intro">
+        <p class="eyebrow">THE KESAR BAKES PROMISE</p>
+        <h2>Simple ingredients.<br><span>Thoughtful baking.</span></h2>
+        <p>Little moments deserve something delicious. We make every bake with care, so you can make every celebration a little sweeter.</p>
+      </div>
+      <div class="benefits">
+        <article class="benefit"><span class="benefit-icon">♡</span><h3>Eggless by default</h3><p>Everything is eggless unless you ask otherwise.</p></article>
+        <article class="benefit"><span class="benefit-icon">🎂</span><h3>Made for your moment</h3><p>Custom birthday cakes with 24 hours' notice.</p></article>
+        <article class="benefit"><span class="benefit-icon">✦</span><h3>A little delivery treat</h3><p>Free delivery within 5 km on orders above ₹800.</p></article>
+        <article class="benefit offer-benefit"><span class="benefit-icon">10%</span><h3>First order, sweeter</h3><p>New here? Use code <strong>FIRSTBITE</strong> for 10% off your first order.</p></article>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading">
+        <p class="eyebrow">KIND WORDS</p><h2>A little love from our customers</h2>
+        <p class="sample-label">Sample reviews for this fictional project</p>
+      </div>
+      <div class="review-grid">
+        <blockquote>“The kesar pista cake was the star of my mother's birthday.”<cite>— Sample customer review</cite></blockquote>
+        <blockquote>“Cookies that taste like home, and the delivery was on time.”<cite>— Sample customer review</cite></blockquote>
+        <blockquote>“Ordered brownies for office twice in one week.”<cite>— Sample customer review</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="enquiry-section" id="enquiry">
+      <div class="enquiry-copy">
+        <p class="eyebrow">LET'S MAKE SOMETHING DELICIOUS</p>
+        <h2>Have a craving<br>or a celebration?</h2>
+        <p>Tell us what you have in mind. Send an enquiry and we'll have the details ready for your order conversation.</p>
+        <div class="hours-card"><span>OPENING HOURS</span><strong>Tuesday to Sunday</strong><strong>10 am to 8 pm</strong><small>Indore</small></div>
+      </div>
+      <form class="enquiry-form" id="enquiryForm" novalidate>
+        <h3>Send an enquiry</h3>
+        <p class="form-intro">Fields marked * are required.</p>
+        <label for="customerName">Your name *</label>
+        <input id="customerName" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Enter your name">
+        <small class="error" id="nameError"></small>
+
+        <label for="customerContact">Email or phone *</label>
+        <input id="customerContact" name="contact" type="text" required placeholder="How can we reach you?">
+        <small class="error" id="contactError"></small>
+
+        <label for="productChoice">What would you like? *</label>
+        <select id="productChoice" name="product" required>
+          <option value="">Choose an item</option>
+          <option>Kesar pista cake (500 g)</option><option>Chocolate truffle cake (500 g)</option>
+          <option>Custom birthday cake</option><option>Atta jaggery cookies (250 g)</option>
+          <option>Millet crackers (200 g)</option><option>Eggless brownies (box of 6)</option>
+          <option>Rose milk cupcakes (box of 4)</option><option>Whole-wheat banana bread</option>
+          <option>Something else</option>
+        </select>
+        <small class="error" id="productError"></small>
+
+        <label for="orderDetails">Order details</label>
+        <textarea id="orderDetails" name="details" rows="4" placeholder="Quantity, preferred date, message on cake, etc."></textarea>
+        <button class="button button-primary submit-button" type="submit">Prepare my enquiry</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+        <p class="privacy-note">This demo form prepares an enquiry message on your device. It does not send or store personal details.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><img src="images/raw/kesar-bakes-mark.svg" alt="" width="36" height="36"><span>Kesar <em>Bakes</em></span></a>
+    <p>Kesar Bakes is a fictional bakery created for an EdVyro practice project.</p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

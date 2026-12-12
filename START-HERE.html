@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Responsive Business Landing Page - EdVyro project pack</title>
+<style>
+:root{--ink:#20152b;--copy:#4f5869;--accent:#6d28d9;--soft:#f4effc;--line:#e4dcef}
+*{box-sizing:border-box}
+body{margin:0;background:#faf8fd;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:min(860px,calc(100% - 28px));margin:28px auto 56px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+header svg{width:46px;height:46px;flex:none}
+header span{font-weight:800;color:#4c1d95;letter-spacing:.01em}
+article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.08;margin:8px 0 12px;text-wrap:balance}
+h2{font-size:1.2rem;margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+p,li,td{color:var(--copy)}
+strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chips span{padding:6px 11px;border-radius:999px;background:var(--soft);color:#4c1d95;font-weight:700;font-size:.85rem}
+.brief{background:var(--soft);border-radius:16px;padding:4px 20px;border-left:4px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:38%;word-break:break-word}
+code{font:600 .86rem ui-monospace,Consolas,monospace;color:#3b0764}
+ol,ul{padding-left:22px} li{margin:6px 0}
+.checklist li::marker{content:"\2610  ";color:var(--accent)}
+.submit{border:2px solid var(--accent);border-radius:16px;padding:6px 20px}
+footer{margin-top:22px;font-size:.85rem;color:#6b7280}
+footer a,article a{color:var(--accent)}
+@media print{body{background:#fff}main{width:100%;margin:0}article{border:0;padding:0}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="#1364d8"><path fill-rule="evenodd" d="M2.028 11.25A10 10 0 0 1 12 2c-.83 0-1.57.364-2.18.921c-.605.554-1.116 1.328-1.53 2.242c-.416.92-.74 1.996-.959 3.163a20 20 0 0 0-.318 2.924zm0 1.5h4.985c.036 1.002.143 1.988.318 2.924c.22 1.167.543 2.243.959 3.163c.414.914.925 1.688 1.53 2.242c.61.557 1.35.921 2.18.921c-5.27 0-9.589-4.077-9.972-9.25" clip-rule="evenodd"/><path d="M12 2c.831 0 1.57.364 2.18.921c.605.554 1.117 1.328 1.53 2.242c.417.92.74 1.996.959 3.163c.175.936.282 1.922.318 2.924h4.985A10 10 0 0 0 12 2m4.669 13.674c-.219 1.167-.542 2.243-.959 3.163c-.413.914-.925 1.688-1.53 2.242c-.61.557-1.349.921-2.18.921c5.27 0 9.589-4.077 9.972-9.25h-4.985a20 20 0 0 1-.318 2.924"/><path d="M12 3.396c-.275 0-.63.117-1.043.495c-.416.38-.833.977-1.201 1.79c-.366.808-.663 1.784-.867 2.873c-.16.859-.26 1.768-.296 2.696h6.814a18.5 18.5 0 0 0-.296-2.696c-.204-1.09-.5-2.065-.867-2.872c-.368-.814-.784-1.41-1.2-1.791c-.414-.378-.769-.495-1.044-.495m-3.111 12.05c.204 1.09.501 2.065.867 2.873c.368.813.785 1.41 1.2 1.79c.414.379.77.496 1.044.496c.275 0 .63-.117 1.044-.495c.416-.381.832-.978 1.2-1.791c.366-.808.663-1.783.867-2.873c.161-.858.261-1.768.296-2.696H8.593c.035.928.135 1.838.296 2.696" opacity=".5"/></g></svg>
+<span>EdVyro project pack</span></header>
+<article>
+<div class="eyebrow">Web Development &middot; Task 2</div>
+<h1>Responsive Business Landing Page</h1>
+<p>Build a landing page for Kesar Bakes, a fictional home bakery, from the supplied brief: menu, offers, reviews and an order enquiry form.</p>
+<div class="chips"><span>Beginner-friendly</span><span>4–6 hours</span><span>15 files</span><span>Pack 2026.12</span></div>
+<h2>The brief</h2>
+<div class="brief"><p>Kesar Bakes (fictional, Indore) takes every order on WhatsApp and loses track of them. They want one page that shows the menu and collects enquiries, and that works on the phones their customers use.</p><p>Build the landing page from the brief: hero, menu cards, why us, reviews, enquiry form and footer; make it responsive with Grid or Flexbox; compress the images; publish it.</p></div>
+<h2>What is in this pack</h2>
+<table><tr><td><code>kesar-bakes-brief.pdf</code></td><td>The client brief: menu, business details, colours, sample reviews and the quality checklist.</td></tr><tr><td><code>content/menu.json</code></td><td>The eight menu items with prices, short descriptions, image names and alt text.</td></tr><tr><td><code>content/page_copy.md</code></td><td>Words for the hero, why-us, reviews, hours and footer (facts kept exactly).</td></tr><tr><td><code>content/colour_contrast.md</code></td><td>Contrast ratios for the brand colours, worked out, and which pairs to use for text.</td></tr><tr><td><code>content/enquiry_form_spec.md</code></td><td>Form fields, rules and the exact error messages.</td></tr><tr><td><code>images/raw/hero-raw.jpg</code></td><td>Raw illustration 2000 x 1125 (too heavy on purpose: compress it).</td></tr><tr><td><code>images/raw/cakes-raw.jpg</code></td><td>Raw illustration 1400 x 1050 (too heavy on purpose: compress it).</td></tr><tr><td><code>images/raw/cookies-raw.jpg</code></td><td>Raw illustration 1400 x 1050 (too heavy on purpose: compress it).</td></tr><tr><td><code>images/raw/brownies-cupcakes-raw.jpg</code></td><td>Raw illustration 1400 x 1050 (too heavy on purpose: compress it).</td></tr><tr><td><code>images/raw/banana-bread-raw.jpg</code></td><td>Raw illustration 1400 x 1050 (too heavy on purpose: compress it).</td></tr><tr><td><code>images/kesar-bakes-mark.svg</code></td><td>A simple cake mark (no text): set the name next to it in your chosen font.</td></tr><tr><td><code>images/image_guide.md</code></td><td>How to resize, compress and use the images with srcset, width/height and alt text.</td></tr><tr><td><code>wireframes_360_768_1280.pdf</code></td><td>Printable frames for sketching the page at three widths.</td></tr><tr><td><code>landing_page_checklist.md</code></td><td>Self-check for the landing page.</td></tr><tr><td><code>README_template.md</code></td><td>README with the screenshots and checks the deliverable asks for.</td></tr></table>
+<h2>Start here: your first hour</h2>
+<ol><li>Read <code>kesar-bakes-brief.pdf</code> and <code>content/page_copy.md</code>.</li><li>Sketch the three widths on the wireframe sheet.</li><li>Compress the raw images with <code>images/image_guide.md</code> and note the sizes.</li><li>Build the page mobile first; take menu data from <code>content/menu.json</code> by hand (Task 3 renders it with JavaScript).</li><li>Build the form from <code>content/enquiry_form_spec.md</code>, publish, and add screenshots to the README.</li></ol>
+<h2>Passing checklist</h2>
+<p>The reviewer checks each of these. Tick them off before you submit.</p>
+<ul class="checklist"><li>Build the hero, menu cards, why-us section, reviews and footer using the content in the brief.</li><li>Make the layout responsive with CSS Grid or Flexbox and use compressed images with alt text.</li><li>Add an enquiry form with labels, required fields and helpful error messages, then publish the page.</li><li>Put your work and a short explanation in one public or view-only link.</li></ul>
+<h2>What strong work looks like</h2>
+<ul><li>Facts and prices exactly as in the brief.</li><li>Readable colours (cocoa text, saffron only for backgrounds).</li><li>Compressed images with width, height and alt.</li><li>Accessible form with helpful messages.</li><li>Looks deliberate at 360, 768 and 1280 px.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Saffron text on cream (2:1 contrast).</li><li>Uploading the raw 2000 px JPEGs.</li><li>Placeholder text as labels.</li><li>Inventing a street address or a real-looking phone number.</li><li>A fixed price for the custom cake.</li></ul>
+<h2>Free tools that work for this task</h2><p>VS Code with Live Server, Squoosh, Browser DevTools, WebAIM contrast checker, GitHub Pages or Netlify.</p>
+<h2>What to submit</h2>
+<div class="submit"><p><strong>Deliverable:</strong> GitHub repository with the live page link and phone and laptop screenshots in the README.</p><p>Submit one public or view-only link. Put supporting files in the same repository, folder, or project page so one link is enough.</p>
+<p>Videos go on Google Drive shared as &ldquo;Anyone with the link&rdquo;. YouTube links are not accepted.</p></div>
+<footer><p>Every person, company, product and number in this pack is fictional and made by EdVyro for practice.
+You may use these files in your submission and your portfolio. Online guide for this task:
+<a href="https://edvyro.in/datasets/task-kits/web-development-task-2.html">https://edvyro.in/datasets/task-kits/web-development-task-2.html</a></p><p>Track icon: Solar Icons by 480 Design, CC BY 4.0.</p></footer>
+</article></main></body></html>
