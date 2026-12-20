@@ -29,3 +29,27 @@ The enquiry form validates the fields and prepares a message locally. It does no
 - Check image paths and alt text.
 - Add phone and laptop screenshots to this README.
 - Publish with GitHub Pages or Netlify and add the live link here.
+
+
+## Accessibility and Performance Capstone
+
+### Lighthouse Before and After Results
+
+| Category | Before | After |
+|---|---:|---:|
+| Performance | 87 | 97 |
+| Accessibility | 96 | 100 |
+| Best Practices | 96 | 100 |
+| SEO | 100 | 100 |
+
+### Improvements Made
+- Improved text and background colour contrast.
+- Added a custom Kesar Bakes favicon.
+- Linked the favicon in the HTML document.
+- Improved overall Lighthouse Performance score.
+- Re-tested the website using mobile Lighthouse audits.
+
+### Audit Reports
+- Before: [Lighthouse Before Report](audit/lighthouse-before.html)
+- After: [Lighthouse After Report](audit/lighthouse-after.html)
+
