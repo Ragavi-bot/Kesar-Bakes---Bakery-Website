@@ -59,8 +59,7 @@ h1 span, .about-intro h2 span { color: var(--leaf); }
 .product-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
 .product-card img {
   width: 100%;
-  height: auto;
-  aspect-ratio: 6 / 5;
+  height: 250px;
   object-fit: contain;
   display: block;
   background: var(--cream);
