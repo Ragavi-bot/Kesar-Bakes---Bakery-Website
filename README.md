@@ -62,6 +62,9 @@ The enquiry form validates the fields and prepares a message locally. It does no
 - Before: [Lighthouse Before Report](audit/lighthouse-before.html)
 - After: [Lighthouse After Report](audit/lighthouse-after.html)
 
+### Mobile Screenshot
+
+![Kesar Bakes Mobile View](kesar-bakes-mobile.png)
 
 ### Manual Accessibility and Responsiveness Testing
 
