@@ -82,7 +82,14 @@ h1 span, .about-intro h2 span { color: var(--leaf); }
 .offer-benefit { background: #f7e8ca; }
 .reviews-section { background: white; }
 .sample-label { display: inline-block; background: var(--cream); padding: 5px 12px; border-radius: 20px; color: var(--cocoa) !important; font-size: .8rem; font-weight: 700; }
-.review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1120px; margin: auto; }
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1120px;
+  margin: auto;
+  align-items: stretch;
+}
 .review-grid blockquote { margin: 0; padding: 28px; background: var(--cream); border-radius: 16px; color: var(--cocoa); font: 600 1.12rem/1.55 "Playfair Display", serif; }
 .review-grid cite { display: block; margin-top: 20px; color: var(--leaf); font: 700 .75rem "DM Sans", sans-serif; }
 .enquiry-section { padding: 88px max(7vw, 24px); background: #f4eee5; display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
