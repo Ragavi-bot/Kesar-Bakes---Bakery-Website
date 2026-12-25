@@ -66,6 +66,10 @@ The enquiry form validates the fields and prepares a message locally. It does no
 
 ![Kesar Bakes Mobile View](kesar-bakes-mobile.png)
 
+### Desktop Screenshot
+
+![Kesar Bakes Desktop View](kesar-bakes-desktop.png)
+
 ### Manual Accessibility and Responsiveness Testing
 
 - [x] Tested website at 360px mobile width.
