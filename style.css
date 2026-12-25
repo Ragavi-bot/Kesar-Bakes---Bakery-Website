@@ -37,7 +37,11 @@ h1 span, .about-intro h2 span { color: var(--leaf); }
 .button-outline { border-color: var(--cocoa); color: var(--cocoa); }
 .button-outline:hover { background: white; }
 .hero-note { color: var(--leaf); font-weight: 700; font-size: .9rem; margin-top: 22px; }
-.hero-art { position: relative; }
+.hero-art {
+  position: relative;
+  min-width: 0;
+  contain: layout;
+}
 .hero-art > img {
   display: block;
   width: 100%;
