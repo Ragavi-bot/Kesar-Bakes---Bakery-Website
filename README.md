@@ -43,17 +43,17 @@ The enquiry form validates the fields and prepares a message locally. It does no
 | SEO | 100 | 100 |
 
 ### Improvements Made
-
 - Improved text and background colour contrast for better readability.
 - Added a custom Kesar Bakes favicon and linked it in the HTML document.
 - Added descriptive alternative text to images.
-- Added appropriate width and height attributes to images to reduce layout shifts.
+- Added width and height attributes to images to reduce layout shifts.
 - Optimised images using WebP format and responsive image sizes.
 - Added accessible form labels and matching input IDs.
-- Added visible keyboard focus indicators for form controls.
-- Added a meta description to improve SEO.
+- Added visible keyboard focus indicators.
+- Added a meta description for SEO.
 - Reduced unnecessary Google Fonts weights to improve loading performance.
 - Improved responsive layouts for mobile, tablet and desktop screens.
+
 
 ### Audit Reports
 - Before: [Lighthouse Before Report](audit/lighthouse-before.html)
